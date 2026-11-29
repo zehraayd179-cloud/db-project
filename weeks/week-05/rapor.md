@@ -7,7 +7,7 @@
 ---
 
 ### 1. Ne Yaptım?
-Bu ödevde ilk beş haftanın birleştirilmesi sağlandı. Bölüm 1'de Python ile algoritma izleme, en uzun seri bulma ve sözlük tabanlı elle gruplama yapıldı. Bölüm 2'de veritabanı kavramları (Excel vs DB, primary key, DBMS) açıklandı. Bölüm 3'te tek tablolu SELECT ve WHERE sorguları yazıldı. Bölüm 4'te ise GROUP BY ve NULL değerlerin istatistikler üzerindeki etkileri incelenerek sonuçlar yorumlandı.
+Bu ödevde ilk beş haftanın birleştirilmesini sağladım. Bölüm 1'de Python ile algoritma izleme, en uzun seri bulma ve sözlük tabanlı elle gruplama yaptım. Bölüm 2'de veritabanı kavramları (Excel vs DB, primary key, DBMS) açıkladım. Bölüm 3'te tek tablolu SELECT ve WHERE sorguları yazdım. Bölüm 4'te ise GROUP BY ve NULL değerlerin istatistikler üzerindeki etkileri incelenerek sonuçlar yorumladım.
 
 ### 2. Beklemediğim Bir Sonuç
 `COUNT(batarya_level)` sorgusunu çalıştırdığımda toplam satır sayısı ile dolu sütun sayısı arasında 1 fark olduğunu gördüm. Başta sorguda hata yaptığımı sandım ancak bir kaydın batarya verisinin NULL (boş) girildiğini fark ettim. Veritabanında eksik verilerin analitiği ne kadar değiştirebileceğini bizzat görmüş oldum.
@@ -29,4 +29,4 @@ Bu ödevde ilk beş haftanın birleştirilmesi sağlandı. Bölüm 1'de Python i
 4. **İki ortalama (Hafta 5):** `AVG(sutun)` boş değerleri hesaba katmazken, `AVG(COALESCE(sutun, 0))` boş değerleri sıfır kabul ederek ortalamaya dahil eder. Boş verinin "veri yok" mu yoksa "değeri sıfır" mı anlamına geldiğine bağlıdır; ancak sensör ölçümlerinde kayıp veriyi sıfır kabul etmek gerçek durumu bozacağı için `AVG(sutun)` daha dürüst bir yaklaşım sunar.
 
 ### 6. Hocaya Soru
-Şu an için her şey net, teşekkürler hocam.
+Şu an için her şey yeterli, teşekkürler hocam.
